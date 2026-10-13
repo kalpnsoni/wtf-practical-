@@ -1,0 +1,33 @@
+ITUS102 - PRACTICAL EXAMINATION | DEBUGGING AND IMPLEMENTATION REPORT
+Date: 13-10-2026 | Task 02 - Library Late-Return Fine Calculator
+
+Enrollment No.: 26CE103
+Name: KALP SONI
+
+SIMPLE BUGS (write a brief explanation for each)
+Bug | Original problem                          | Correction made                         | Why required
+S1  | href was set to "#calcuator" (typo)       | Corrected target to href="#calculator"   | Enables smooth scrolling navigation to the calculator section.
+S2  | Used generic <div> for footer             | Replaced container with semantic <footer>| Adheres to semantic HTML5 standards for site footers.
+S3  | Missing colon in "background-color #f1..."| Added colon: "background-color: #f1..." | Fixes CSS syntax so the background color renders properly.
+S4  | Selector used was class ".pageTitle"      | Changed selector to ID "#pageTitle"     | Matches existing ID in HTML so heading styles apply.
+S5  | Value subtracted 1: "value) - 1"          | Removed "- 1"                           | Ensures the calculation uses the actual days entered.
+S6  | processingCharge was set to 100           | Changed value to 10                     | Fulfills the requirement of a ₹10 processing charge.
+
+CODE COMPLETION / IMPLEMENTATION (briefly state what was completed)
+M1: Added <meta charset="UTF-8"> and viewport meta tags inside <head>.
+M2: Added semantic <aside class="notice"> with <h2>Important Note</h2> and user advisory message.
+M3: Styled .nav-links with display: flex; and justify-content: space-between;.
+M4: Configured .cards using display: grid; grid-template-columns: repeat(2, 1fr);.
+M5: Implemented @media (max-width: 600px) with single-column grid and flex-direction: column.
+M6: Implemented calculateFine() returning days * books * rate.
+D1: Implemented chooseRate() with if-else returning 5 (Student), 3 (Staff), and 10 (Visitor).
+D2: Implemented calculateTotal() returning 0 when fine is 0, otherwise fine + processingCharge.
+D3: Implemented buildBreakdown() with a for-loop showing cumulative fine progression per day.
+
+FUNCTIONAL TEST
+Test input: 5 late days; 2 books; Student
+Observed result: Rate: ₹5 | Basic fine: ₹50 | Total including applicable processing charge: ₹60; Day 5 Cumulative fine = ₹50
+Mobile layout checked (Yes/No): Yes
+
+GIT VERSION CONTROL
+git log -1 https://github.com/kalpnsoni/wtf-practical-.git
