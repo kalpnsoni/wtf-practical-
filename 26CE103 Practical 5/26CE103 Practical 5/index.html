@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>City Care Hospital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h2 id="heading"><strong>Registration Form</strong> </h2>
+    <hr>
+    <form>
+        <h3>Patient Details</h3>
+        <label>Name:</label>
+        <input type="text" placeholder="Enter Patient Name" id="name">
+        <br>
+        <label>Date of Birth:</label>
+        <input type="date" placeholder="Enter DOB" id="dob">
+        <br>
+        <label>Mobile Number:</label>
+        <input type="tel" placeholder="Enter Mobile Number" id="mobile">
+        <br>
+        <label for="gender">Gender:</label>
+        <input type="radio" name="gender">Male
+        <input type="radio" name="gender">Female
+        <br>
+        <label>Email ID:</label>
+        <input type="email" id="email">
+        <br>
+        <label>Type of Case:</label>
+        <select>
+            <option value="First Case">First Case</option>
+            <option value="Emergency Case">Emergency Case</option>
+        </select>
+        <br>
+        <hr>
+        <h3>Health History</h3>
+        <label>Is Patient Suffering From any prior disease?</label>
+        <input type="radio" name="disease">Yes
+        <input type="radio" name="disease">No
+        <br>        
+        <label>Type Of disease:</label>
+        <select>
+            <option value="Suger">Sugar</option>
+            <option value="Blood Presure">High Blood Presure</option>
+            <option value="Asthma">Asthma</option>
+            <option value="Thyroid Disorder">Thyroid Disorder</option>
+            <option value="Other">Other</option>
+        </select>
+        <br>
+        <label >If you selected 'Other':</label>
+        <input type="text" placeholder="Type here">
+        <hr>
+        <h3>Contect Details for Emergency</h3>
+        <label>Name:</label>
+        <input type="text" placeholder="Enter Name">
+        <br>
+        <label>Mobile Number:</label>
+        <input type="number" placeholder="Enter mobile number">
+        <br>
+        <label>Relation with Patient</label>
+        <input type="text" placeholder="Enter Relation ">
+        <hr>
+        <h3>Past Visit</h3>
+        <br>
+        <label>If You have visited our Hospital?</label>
+        <input type="radio" name="visit">Yes<input type="radio" name="visit">No
+        <br>
+        <label>Date:</label>
+        <input type="date">
+        <br>
+        <label>Upload Here last Description Page:</label>
+        
+  
+  <input type="file" id="profilePic" name="profilePic" accept="image/png, image/jpeg" multiple required>
+  <br><br>
+  <input type="button" value="Upload"><br>
+  <input type="submit" value="Submit">
+
+
+    </form>
+    <script src="script.js"></script>
+</body>
+</html>
